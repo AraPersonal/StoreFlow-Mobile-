@@ -36,7 +36,7 @@ fun ProductsScreen(viewModel: StoreViewModel, navController: NavController) {
             )
         },
         floatingActionButton = {
-            FloatingActionButton(onClick = { showAddDialog = true }, containerColor = Color(0xFF6366F1), contentColor = Color.White) {
+            FloatingActionButton(onClick = { showAddDialog = true }, containerColor = Color(0xFF2563EB), contentColor = Color.White) {
                 Icon(Icons.Default.Add, contentDescription = "Add Product")
             }
         }

@@ -2,9 +2,9 @@ package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Indigo500 = Color(0xFF6366F1)
+val Indigo500 = Color(0xFF2563EB)
 val Pink500 = Color(0xFFEC4899)
-val Slate900 = Color(0xFF0F172A)
+val Slate900 = Color(0xFF0B1121)
 
 val BluePrimary = Indigo500
 val BlueDark = Color(0xFF4F46E5)
