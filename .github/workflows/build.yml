@@ -25,18 +25,19 @@ jobs:
           cache: gradle
 
       - name: Grant execute permission for gradlew
-        run: chmod +x gradlew
+        run: chmod +x app/gradlew
 
       - name: Setup Gradle properties
         run: |
-          echo "android.useAndroidX=true" >> gradle.properties
-          echo "android.suppressUnsupportedCompileSdk=35" >> gradle.properties
+          echo "android.useAndroidX=true" >> app/gradle.properties
+          echo "android.suppressUnsupportedCompileSdk=35" >> app/gradle.properties
 
       - name: Generate Dummy Keystore for Build (Optional but prevents signing errors)
         run: |
-          keytool -genkey -v -keystore debug.keystore -alias androiddebugkey -storepass android -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+          keytool -genkey -v -keystore app/debug.keystore -alias androiddebugkey -storepass android -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
 
       - name: Build Debug APK
+        working-directory: ./app
         run: ./gradlew assembleDebug --no-daemon
 
       - name: Upload APK Artifact
