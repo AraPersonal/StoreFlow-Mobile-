@@ -87,7 +87,7 @@ fun AppBackground(isDarkMode: Boolean = true, content: @Composable () -> Unit) {
             .fillMaxSize()
             .drawBehind {
                 val bgColor = if (isDarkMode) Color(0xFF0F172A) else Color(0xFFF8FAFC)
-                val c1 = if (isDarkMode) Color(0xFF6366F1).copy(alpha = 0.2f) else Color(0xFF3B82F6).copy(alpha = 0.15f)
+                val c1 = if (isDarkMode) Color(0xFF2563EB).copy(alpha = 0.2f) else Color(0xFF3B82F6).copy(alpha = 0.15f)
                 val c2 = if (isDarkMode) Color(0xFFEC4899).copy(alpha = 0.2f) else Color(0xFF8B5CF6).copy(alpha = 0.1f)
                 drawRect(bgColor)
                 drawCircle(

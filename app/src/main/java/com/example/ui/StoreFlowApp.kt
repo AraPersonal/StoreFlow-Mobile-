@@ -55,6 +55,7 @@ fun StoreFlowApp(viewModel: StoreViewModel) {
                     composable("products") { ProductsScreen(viewModel, navController) }
                     composable("customers") { CustomersScreen(viewModel, navController) }
                     composable("reports") { ReportsScreen(viewModel, navController) }
+                    composable("expenses") { ExpensesScreen(viewModel, navController) }
                     composable("settings") { SettingsScreen(viewModel, navController) }
                 }
 
@@ -68,7 +69,7 @@ fun StoreFlowApp(viewModel: StoreViewModel) {
                         .padding(bottom = 24.dp)
                         .fillMaxWidth(0.9f)
                         .height(64.dp)
-                        .frostedGlass(RoundedCornerShape(999.dp), backgroundAlpha = if(isDarkMode) 0.15f else 0.6f, borderAlpha = if(isDarkMode) 0.08f else 0.55f)
+                        .frostedGlass(RoundedCornerShape(999.dp), backgroundAlpha = if(isDarkMode) 0.15f else 0.6f, borderAlpha = if(isDarkMode) 0.08f else 0.55f, isDarkMode = isDarkMode)
                         .padding(horizontal = 4.dp),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.SpaceEvenly

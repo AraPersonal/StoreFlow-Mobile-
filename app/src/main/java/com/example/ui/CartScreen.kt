@@ -118,7 +118,7 @@ fun CartScreen(viewModel: StoreViewModel, navController: NavController) {
                     },
                     modifier = Modifier.fillMaxWidth().height(56.dp),
                     shape = RoundedCornerShape(16.dp),
-                    colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF6366F1), contentColor = Color.White)
+                    colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF2563EB), contentColor = Color.White)
                 ) {
                     Text("تایید و ثبت فاکتور", fontSize = 16.sp, fontWeight = FontWeight.Bold)
                 }
